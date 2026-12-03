@@ -1,7 +1,7 @@
 # Written by script/pazedo/tap in github.com/jakubdyszkiewicz/pazedo.
 cask "pazedo" do
-  version "0.1.3"
-  sha256 "6dd1f6b1721c85c2deb8a0d70863d2ac4840f251599e515bd3afd2a5e2ae5aed"
+  version "0.1.4"
+  sha256 "701b24445ae0e29289639000837dd02c938ab2a2a976696350008122f7a528e9"
 
   url "https://github.com/jakubdyszkiewicz/pazedo/releases/download/pazedo-v#{version}/Pazedo-#{version}-macos-aarch64.zip"
   name "Pazedo"
